@@ -9,7 +9,7 @@
 ## Testing Setup
 1. On your computer, open up a tab with the [Issues from this Repo](https://github.com/codeforbtv/green-up-app/issues). Pin it. 
 1. Open another tab with the testing targets John sent to you. Pin it. 
-1. In a text editor, enter [testing environment details](/testing-environment-details) to paste into issues. 
+1. In a text editor, enter [testing environment details](https://github.com/codeforbtv/green-up-app/wiki/Testing-Environment-Details) to paste into issues. 
 
 ## Found a Bug?
 1. When you hit a bug, click the green "New Issues" button in the Issues tab. 
