@@ -15,12 +15,5 @@
 1. When you hit a bug, click the green "New Issues" button in the Issues tab. 
 1. Title the issue something descriptive (Crash on Message Reload). 
 1. You'll see a set of existing issues.  Do any of them look like the same one you're reporting? Click on it if so. 
-1. Enter steps to reproduce the error.  Example: 
-```
-1. Log in
-2. Tap Teams
-3. Tap New Team
-4. Add details and Save team
-5. App crashes to the Expo window, flashes twice, then starts the app back up.
-```
+1. Describe the Bug following this [Issue Format](https://github.com/codeforbtv/green-up-app/wiki/Bug-Details)
 1. Paste your [testing environment details](/testing-environment-details).  
