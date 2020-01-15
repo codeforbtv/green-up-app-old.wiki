@@ -15,5 +15,5 @@
 1. When you hit a bug, click the green "New Issues" button in the Issues tab. 
 1. Title the issue something descriptive (Crash on Message Reload). 
 1. You'll see a set of existing issues.  Do any of them look like the same one you're reporting? Click on it if so. 
-1. Describe the Bug following this [Issue Format](https://github.com/codeforbtv/green-up-app/wiki/Issue-Details)
+1. Describe the Bug following this [Issue Format](https://github.com/codeforbtv/green-up-app/wiki/Issue-Details) using [Markdown Syntax](https://www.markdownguide.org/basic-syntax/)
 1. Paste your [testing environment details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details).  
