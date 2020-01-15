@@ -1,4 +1,5 @@
 [This uses Markdown Syntax](https://www.markdownguide.org/basic-syntax/)
+
 **Smartphone (please complete the following information):**
  - Device: [e.g. iPhone6]
  - OS: [e.g. iOS8.1]
