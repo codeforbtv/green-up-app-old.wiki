@@ -16,10 +16,12 @@
 1. Title the issue something descriptive (Crash on Message Reload). 
 1. You'll see a set of existing issues.  Do any of them look like the same one you're reporting? Click on it if so. 
 1. Enter steps to reproduce the error.  Example: 
-``
+`
+<pre>
 Log in
 Tap Teams
 Tap New Team
 Add details and Save team.
-App crashes to the Expo window, flashes twice, then starts the app back up.``
+App crashes to the Expo window, flashes twice, then starts the app back up.
+</pre>`
 1. Paste your [testing environment details](/testing-environment-details).  
