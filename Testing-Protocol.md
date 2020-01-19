@@ -1,19 +1,31 @@
 # Here is how we test the Green Up App
 ## Preparation
-1. Slack the email address on your Apple account to the Tech Lead (@John Need) 
-1. Have a GitHub account
-1. If you're using an iPhone, download the TestFlight app.  John will have set up access to the app for you. 
+1. Create a GitHub account, join our Slack channel #green-up
+1. To access the app, Slack your email address associated with your AppleId to the Tech Lead (@John Need) 
+1. If you're using an iPhone, download the TestFlight app.  John will enable access to the beta app for you. Find further information at [TestFlight](https://testflight.apple.com) 
 1. If you have an Android, download the Expo app, and scan [This QR Code](https://expo.io/@c4btv/Green-Up-Vermont?release-channel=qa)
-1. Await an email from John with testing targets when a new App version is made available. 
+1. When a new app version is made available, our slack channel will display a new commit to the repository - you can do a quick search by using the following parameters: `in:#green-up has:lien commit`
+
+## Running the latest version in Apple devices
+1. Delete your current beta version
+1. Open TestFlight
+1. Download the beta application + open it
 
 ## Testing Setup
 1. On your computer, open up a tab with the [Issues from this Repo](https://github.com/codeforbtv/green-up-app/issues). Pin it. 
-1. Open another tab with the testing targets John sent to you. Pin it. 
-1. In a text editor, enter [test device details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details) to paste into issues. 
+1. Open another tab with the testing targets you have agreed to cover in this test plan(TBU). Pin it. Use it as a guide to ensure we are covering all scenarios.
+1. In a text editor, enter [test device details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details) to report new issues. 
 
 ## Found a Bug?
-1. When you hit a bug, click the green "New Issues" button in the Issues tab. 
-1. Title the issue something descriptive (Crash on Message Reload). 
-1. You'll see a set of existing issues.  Do any of them look like the same one you're reporting? Click on it if so. 
+**If you are using TestFlight:**
+1. Take a screenshot 
+1. Add any relevant highlights using the editor function
+1. Send it to the developers - first option in the share menu
+1. Add a description relevant to the bug 
+
+**If you prefer using Github:**
+1. When you hit a bug, go to Issues > "New Issues" in GitHub. Then click on the Bug report Get Started button.
+1. Title the issue something descriptive (Crash on Message Reload) + operating system. 
+1. If you have access to the beta service to find similar issue, use it to see a set of existing issues.  Do any of them look like the same one you're reporting? Click on it and confirm that it is indeed the same issue. 
 1. Describe the Bug following this [Issue Format](https://github.com/codeforbtv/green-up-app/wiki/Issue-Details) using [Markdown Syntax](https://www.markdownguide.org/basic-syntax/)
-1. Paste your [testing environment details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details).  
+1. Include your [testing environment details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details).  
