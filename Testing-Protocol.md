@@ -4,7 +4,7 @@
 1. To access the app, Slack your email address associated with your AppleId to the Tech Lead (@John Need) 
 1. If you're using an iPhone, download the TestFlight app.  John will enable access to the beta app for you. Find further information at [TestFlight](https://testflight.apple.com) 
 1. If you have an Android, download the Expo app, and scan [This QR Code](https://expo.io/@c4btv/Green-Up-Vermont?release-channel=qa)
-1. When a new app version is made available, our slack channel will display a new commit to the repository - you can do a quick search by using the following parameters: `in:#green-up has:lien commit`
+1. When a new app version is made available, our slack channel will display a new commit to the repository - you can do a quick search by using the following parameters: `in:#green-up has:link commit`
 
 ## Running the latest version in Apple devices
 1. Delete your current beta version
