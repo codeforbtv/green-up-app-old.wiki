@@ -13,7 +13,7 @@
 
 ## Testing Setup
 1. On your computer, open up a tab with the [Issues from this Repo](https://github.com/codeforbtv/green-up-app/issues). Pin it. 
-1. Open another tab with the testing targets you have agreed to cover in this test plan(TBU). Pin it. Use it as a guide to ensure we are covering all scenarios.
+1. Open another tab with the testing targets you have agreed to cover in this [test plan](https://docs.google.com/spreadsheets/d/1kxZg8O7jArHhJcIu6R2f0uPz8SSl5BP2ymJNPdc3uz8/edit?usp=sharing). Pin it. Duplicate the feature you will test and save the new page replacing `template` with your initials. 
 1. In a text editor, enter [test device details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details) to report new issues. 
 
 ## Found a Bug?
