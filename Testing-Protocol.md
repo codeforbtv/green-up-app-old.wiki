@@ -27,7 +27,7 @@
 1. In a text editor, enter [test device details](https://github.com/codeforbtv/green-up-app/wiki/Test-Device-Details) to report new issues.
 
 ### How to document a test?
-1. Open the test plan document
+1. Open the [test plan](https://docs.google.com/spreadsheets/d/1kxZg8O7jArHhJcIu6R2f0uPz8SSl5BP2ymJNPdc3uz8/edit?usp=sharing) document
 1. Right click - duplicate the plan you will be working with
 1. Replace 'template' in the file name you just created and add your initials ie: `Login Template` will become `Login AC`
 1. Fill in the information in cell D1 - D5 
