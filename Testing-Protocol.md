@@ -1,11 +1,11 @@
 ## Quick links:
-[Running the latest version of the App](###running-the-latest-version-in-apple-devices)
+[Running the latest version of the App](#running-the-latest-version-in-apple-devices)
 
-[Testing - Local Setup](##testing-local-setup)
+[Testing - Local Setup](#testing-local-setup)
 
-[How to document a test](###how-to-document-a-test)
+[How to document a test](#how-to-document-a-test)
 
-[Reporting Bugs](###found-a-bug)
+[Reporting Bugs](#found-a-bug)
 
 
 ### Preparation
