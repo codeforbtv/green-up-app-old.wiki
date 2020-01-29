@@ -28,10 +28,11 @@
 
 ### How to document a test?
 1. Open the [test plan](https://docs.google.com/spreadsheets/d/1kxZg8O7jArHhJcIu6R2f0uPz8SSl5BP2ymJNPdc3uz8/edit?usp=sharing) document
-1. Right click - duplicate the plan you will be working with
+1. Select a test to follow, then right click - duplicate the plan you will be working with
 1. Replace 'template' in the file name you just created and add your initials ie: `Login Template` will become `Login AC`
 1. Fill in the information in cell D1 - D5 
 1. Use the statuses specified in cells G2 - G5 to signal if a test passed `P`, needs to be re-tested `R`, or is failing `F`. Fill column C with the status.
+1. Send screen shots if possible
 
 ### Found a Bug?
 **If you are using TestFlight:**
