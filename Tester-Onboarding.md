@@ -8,6 +8,6 @@ Link to Tester Training Video
 
 Self-Quiz (to show you’re ready to start testing)
 
-On Quiz completion, you'll get link to Wiki page with current testing priorities.  
+On Quiz completion, you'll get the link to current [Testing Priorities](https://github.com/codeforbtv/green-up-app/wiki/Testing-Priorities).  
 
 Hey - can you be in Burlington on a Tuesday night to join our Hack Nite? Free pizza and beverages - we'd love to have you! Sign up here: https://www.meetup.com/CodeForBTV/
